@@ -87,101 +87,101 @@ New to the plan? Read this first, then jump to [Day 1](#day-1-7-network).
 - **Prefer another language?** See [Translations](#translations).
 
 ## Day 1-7: Network+
-- Watch videos from Professor Messer's [N10-009 Playlist](https://youtube.com/playlist?list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&si=3rUsqmrdsNK3izh6)
-- Complete any related practice questions or exercises.
+-[ ] Watch videos from Professor Messer's [N10-009 Playlist](https://youtube.com/playlist?list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&si=3rUsqmrdsNK3izh6)
+-[ ] Complete any related practice questions or exercises.
 
 ## Day 8-14: Security+  
 
 ### Strongly Recommend Professor Messer's:  
-- Watch the videos from Professor Messer's [SY0-701 Playlist](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv)  
+-[ ] Watch the videos from Professor Messer's [SY0-701 Playlist](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv)  
 
 ### Another Alternative You Can Use:  
-- Watch Pete Zerger's [SY0-701 Playlist](https://www.youtube.com/watch?v=1E7pI7PB4KI&list=PL7XJSuT7Dq_UDJgYoQGIW9viwM5hc4C7n)  
+-[ ] Watch Pete Zerger's [SY0-701 Playlist](https://www.youtube.com/watch?v=1E7pI7PB4KI&list=PL7XJSuT7Dq_UDJgYoQGIW9viwM5hc4C7n)  
 
 ### Additional Practice:  
-- Complete any related practice questions or exercises. 
+-[ ] Complete any related practice questions or exercises. 
 
 ## Day 15-28: Linux
-- Browse through the Linux Journey tutorials: https://linuxjourney.com/
-- Complete Linux Unhatched on Cisco NetAcad: https://www.netacad.com/courses/linux-unhatched
-- Complete all Linux Hands-on Labs on LabEx: https://labex.io/free-labs/linux
+-[ ] Browse through the Linux Journey tutorials: https://linuxjourney.com/
+-[ ] Complete Linux Unhatched on Cisco NetAcad: https://www.netacad.com/courses/linux-unhatched
+-[ ] Complete all Linux Hands-on Labs on LabEx: https://labex.io/free-labs/linux
 
 
 ## Day 29-42: Python
-- Watch freeCodeCamp's [Learn Python - Full Course for Beginners](https://www.youtube.com/watch?v=rfscVS0vtbw) (free, ~4.5 hours)
-- Complete Codecademy's Learn Python Track (the free tier covers the basics; later lessons need a subscription): https://codecademy.com/learn/learn-python
-- Python.org: https://www.python.org/
-- Real Python: https://realpython.com/
-- Talk Python to Me: https://talkpython.fm/
-- Read "Learn Python the Hard Way": https://learnpythonthehardway.org
-- HackerRank Python: https://www.hackerrank.com/domains/python
-- LabEx Learn Python by Labs: https://labex.io/free-labs/python
+-[ ] Watch freeCodeCamp's [Learn Python - Full Course for Beginners](https://www.youtube.com/watch?v=rfscVS0vtbw) (free, ~4.5 hours)
+-[ ] Complete Codecademy's Learn Python Track (the free tier covers the basics; later lessons need a subscription): https://codecademy.com/learn/learn-python
+-[ ] Python.org: https://www.python.org/
+-[ ] Real Python: https://realpython.com/
+-[ ] Talk Python to Me: https://talkpython.fm/
+-[ ] Read "Learn Python the Hard Way": https://learnpythonthehardway.org
+-[ ] HackerRank Python: https://www.hackerrank.com/domains/python
+-[ ] LabEx Learn Python by Labs: https://labex.io/free-labs/python
 
 ### Youtube Course:
 - https://www.youtube.com/watch?v=egg-GoT5iVk&ab_channel=TheCyberMentor
 
 
 ## Day 43-56: Traffic Analysis
-- Take the Wireshark University course: https://www.wireshark.org/#educationalContent
-- Follow the Wireshark Tutorial on guru99: https://guru99.com/wireshark-tutorial.html
-- Read through the TCPdump Tutorial on DanielMiessler: https://danielmiessler.com/study/tcpdump/
-- Read through the Suricata Quickstart guide: https://docs.suricata.io/en/latest/quickstart.html
+-[ ] Take the Wireshark University course: https://www.wireshark.org/#educationalContent
+-[ ] Follow the Wireshark Tutorial on guru99: https://guru99.com/wireshark-tutorial.html
+-[ ] Read through the TCPdump Tutorial on DanielMiessler: https://danielmiessler.com/study/tcpdump/
+-[ ] Read through the Suricata Quickstart guide: https://docs.suricata.io/en/latest/quickstart.html
 
 ### Youtube:
-- Wireshark Tutorial for Beginners series https://www.youtube.com/watch?v=NjvR4LmwcMU&list=PLBf0hzazHTGPgyxeEj_9LBHiqjtNEjsgt&pp=iAQB
-- Suricata Network IDS/IPS https://www.youtube.com/watch?v=S0-vsjhPDN0&pp=ygUhIFN1cmljYXRhIElEUy9JUFMgU3lzdGVtIFR1dG9yaWFs
+-[ ] Wireshark Tutorial for Beginners series https://www.youtube.com/watch?v=NjvR4LmwcMU&list=PLBf0hzazHTGPgyxeEj_9LBHiqjtNEjsgt&pp=iAQB
+-[ ] Suricata Network IDS/IPS https://www.youtube.com/watch?v=S0-vsjhPDN0&pp=ygUhIFN1cmljYXRhIElEUy9JUFMgU3lzdGVtIFR1dG9yaWFs
 
 ## Day 57-63: Git
-- Complete Codecademy's Git for Beginners course: https://codecademy.com/learn/learn-git
-- Follow the Git Immersion tutorial: http://gitimmersion.com
-- Try Git: https://try.github.io
-- Use [Learn Git Branching](https://learngitbranching.js.org/) for an interactive Git CLI simulator.
+-[ ] Complete Codecademy's Git for Beginners course: https://codecademy.com/learn/learn-git
+-[ ] Follow the Git Immersion tutorial: http://gitimmersion.com
+-[ ] Try Git: https://try.github.io
+-[ ] Use [Learn Git Branching](https://learngitbranching.js.org/) for an interactive Git CLI simulator.
 
 ## Day 64-70: ELK
-- Follow the Complete Guide to the ELK Stack on Logz.io: https://logz.io/learn/complete-guide-elk-stack/
-- Get started with the Elastic Stack using the official docs: https://www.elastic.co/docs/get-started
+-[ ] Follow the Complete Guide to the ELK Stack on Logz.io: https://logz.io/learn/complete-guide-elk-stack/
+-[ ] Get started with the Elastic Stack using the official docs: https://www.elastic.co/docs/get-started
 
 ## Day 71-77: Cloud Platforms
 
 ## Any one of them works fine.
 
 ### GCP:
--  Explore the GCP Getting Started Resource : https://cloud.google.com/getting-started/
--  Google Cloud Platform Documentation: https://cloud.google.com/docs/
--  Google Cloud Platform Blog: https://cloud.google.com/blog/
--  Google Cloud Platform Community: https://cloud.google.com/community/
--   Try hands-on challenges with [Google Cloud Skills Boost](https://www.cloudskillsboost.google)
+-[ ]  Explore the GCP Getting Started Resource : https://cloud.google.com/getting-started/
+-[ ]  Google Cloud Platform Documentation: https://cloud.google.com/docs/
+-[ ]  Google Cloud Platform Blog: https://cloud.google.com/blog/
+-[ ]  Google Cloud Platform Community: https://cloud.google.com/community/
+- [ ]  Try hands-on challenges with [Google Cloud Skills Boost](https://www.cloudskillsboost.google)
 
 ### AWS
-- Explore the AWS Getting Started Resource Center: https://aws.amazon.com/getting-started/
-- Browse through the AWS Tutorials: https://aws.amazon.com/tutorials/
-- Learn through gamified labs on [AWS Cloud Quest](https://aws.amazon.com/training/digital/aws-cloud-quest/)
+-[ ] Explore the AWS Getting Started Resource Center: https://aws.amazon.com/getting-started/
+-[ ] Browse through the AWS Tutorials: https://aws.amazon.com/tutorials/
+-[ ] Learn through gamified labs on [AWS Cloud Quest](https://aws.amazon.com/training/digital/aws-cloud-quest/)
 
 
 ###  Azure
-- Go through Azure Fundamentals: https://learn.microsoft.com/en-us/training/azure/
-- Complete the [Microsoft Learn Azure labs](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/) with sandbox environments
+-[ ] Go through Azure Fundamentals: https://learn.microsoft.com/en-us/training/azure/
+-[ ] Complete the [Microsoft Learn Azure labs](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/) with sandbox environments
 
 ## Day 78-84: Review and Practice
-- Go back through Days 1-77 and review any weak areas.
-- Complete hands-on challenges on TryHackMe: https://tryhackme.com
-- Set up a home lab using VirtualBox or VMware to practice what you have learned.
-- Try building a small project that combines networking, Linux, Python, and security concepts.
+-[ ] Go back through Days 1-77 and review any weak areas.
+-[ ] Complete hands-on challenges on TryHackMe: https://tryhackme.com
+-[ ] Set up a home lab using VirtualBox or VMware to practice what you have learned.
+-[ ] Try building a small project that combines networking, Linux, Python, and security concepts.
 
 ## Day 85-90: Hacking
 
-- Try to hack the challenges on Hack the Box: https://hackthebox.com
-- Practice on vulnerable machines on Vulnhub: https://vulnhub.com
+-[ ] Try to hack the challenges on Hack the Box: https://hackthebox.com
+-[ ] Practice on vulnerable machines on Vulnhub: https://vulnhub.com
 ### Youtube:
-- Ethical Hacking Part 1: https://www.youtube.com/watch?v=3FNYvj2U0HM&ab_channel=TheCyberMentor
-- Ethical Hacking Part 2: https://www.youtube.com/watch?v=sH4JCwjybGs&ab_channel=TheCyberMentor
+-[ ] Ethical Hacking Part 1: https://www.youtube.com/watch?v=3FNYvj2U0HM&ab_channel=TheCyberMentor
+-[ ] Ethical Hacking Part 2: https://www.youtube.com/watch?v=sH4JCwjybGs&ab_channel=TheCyberMentor
 
 ## Day 91-92: One Page Resume
-- Use the provided resume template: https://bowtiedcyber.substack.com/p/killer-cyber-resume-part-ii
-- Cybersecurity Resume Template: https://www.indeed.com/career-advice/resumes-cover-letters/cybersecurity-resume
-- Cybersecurity Resume from Resume-Now: [https://www.resume-now.com/templates/cyber-security-resume](https://www.resume-now.com/cv/templates/data-systems-administration/cyber-security-specialist)
+-[ ] Use the provided resume template: https://bowtiedcyber.substack.com/p/killer-cyber-resume-part-ii
+-[ ] Cybersecurity Resume Template: https://www.indeed.com/career-advice/resumes-cover-letters/cybersecurity-resume
+-[ ] Cybersecurity Resume from Resume-Now: [https://www.resume-now.com/templates/cyber-security-resume](https://www.resume-now.com/cv/templates/data-systems-administration/cyber-security-specialist)
   This template also has sections for skills, certifications, and experience, along with a summary, and a section for education. It also includes a section for technical skills.
-- Save a copy of your finished resume as Markdown (`cv.md`) as well; you will reuse it with career-ops on Day 93. List the labs, CTF rooms and projects from Days 15-90 as hands-on experience.
+-[ ] Save a copy of your finished resume as Markdown (`cv.md`) as well; you will reuse it with career-ops on Day 93. List the labs, CTF rooms and projects from Days 15-90 as hands-on experience.
 
 ## Day 93-95: Where and How to Apply
 - Search for jobs on Indeed: https://indeed.com
